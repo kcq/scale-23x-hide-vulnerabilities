@@ -14,6 +14,15 @@
 ## Node.js Demo App
 
 * [`node.js demo app`](./node)
+* ~9000 vulnerabilities (according to Grype)
+* 0 vulnerabilities after obfuscating the app image
+* Still contains exploitable vulnerabilities
+
+## Hiding Vulnerabilities
+
+* [`Deleting OS package metadata`](./hiding_vulnerabilities)
+* Simple Dockerfile with a few `rm` commands
+* Produces an image where Grype reports only ~200 vulnerabilities (down from 9000+)
 
 ## Tools
 
@@ -24,7 +33,7 @@
 
 ### Vulnerability Hiding Tool
 
-* `MinToolkit` (aka DockerSlim, SlimToolkit)
+* [`MinToolkit`](https://github.com/mintoolkit/mint) (aka DockerSlim, SlimToolkit)
 
 ### Container and System Tools
 

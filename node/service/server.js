@@ -39,4 +39,4 @@ server.get('/ping', (req, res) => {
  
 });
   
-server.listen(1300, () => console.log('Bsides Seattle Demo App (port=1300)...'))
+server.listen(1300, () => console.log('Node.js Demo App (port=1300)...'))

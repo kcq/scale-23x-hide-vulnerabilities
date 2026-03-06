@@ -3,15 +3,15 @@
 ## Demo App Endpoints
 
 * `/ping?url=domain_to_ping`
-* `/services?name=service_name_to_check`
+* `/services?name=service_name_to_check` <- exploitable endpoint because of the vulnerable `systeminformation` dependency
 
 ## Build Demo App Container
 
-`docker build -t mintoolkit/bsides-seattle-demo-app:latest .`
+`docker build -t mintoolkit/scale-node-demo-app:latest .`
 
 ## Run Original Demo App Container
 
-`docker run -it --rm -p 1300:1300 --name bsides --init mintoolkit/scale-node-demo-app:latest`
+`docker run -it --rm -p 1300:1300 --name demoapp --init mintoolkit/scale-node-demo-app:latest`
 
 ## Explore Demo App Container
 
