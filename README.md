@@ -18,7 +18,7 @@
 * 0 vulnerabilities after obfuscating the app image
 * Still contains exploitable vulnerabilities
 
-## Hiding Vulnerabilities
+## Hiding Vulnerabilities the "Hard Way" / by Hand
 
 * [`Deleting OS package metadata`](./hiding_vulnerabilities)
 * Simple Dockerfile with a few `rm` commands
@@ -34,6 +34,9 @@
 ### Vulnerability Hiding Tool
 
 * [`MinToolkit`](https://github.com/mintoolkit/mint) (aka DockerSlim, SlimToolkit)
+* Flags to use (see the README for more details):
+	* `--obfuscate-metadata` - Obfuscate the operating system and application metadata to make it more challenging to identify the image components including OS and application packages.
+ 	* `--obfuscate-app-package-names` - Select the obfuscation mode for the application package names. 
 
 ### Container and System Tools
 
